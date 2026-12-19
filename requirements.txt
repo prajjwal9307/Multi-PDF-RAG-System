@@ -1,0 +1,12 @@
+streamlit
+sentence-transformers
+langchain
+langchain-community
+langchain-experimental
+langchain-groq
+chromadb
+rank-bm25
+pymupdf
+python-dotenv
+pymongo
+bcrypt
